@@ -1,7 +1,7 @@
 import { Typography, IconButton } from "@material-tailwind/react";
 import { NavLink } from "react-router-dom";
 
-const CURRENT_YEAR = new Date().getFullYear();
+const CURRENT_YEAR = 2024;
 const LINKS = [
   { name: "Home", href: "/home" },
   { name: "Submission", href: "/submission" },
@@ -61,7 +61,7 @@ export function Footer() {
           color="blue-gray"
           className="text-center mt-12 font-normal !text-gray-700"
         >
-          &copy; IPDIMS {CURRENT_YEAR} Made by Department of Industrial Design, NIT Rourkela.
+          &copy; IPDIMS {CURRENT_YEAR} Made by Department of Electrical Engineering, NIT Silchar.
         </Typography>
       </div>
     </footer>

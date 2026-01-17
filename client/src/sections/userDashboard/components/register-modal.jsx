@@ -79,12 +79,12 @@ function RegisterModal({ submissionId }) {
                     <p>Payment towards registration should be made through online transfer or Demand Draft. After the payment of Registration fees, authors are requested to fill the online registration form.</p>
                     <h3><strong>The bank details for payment are as follows:</strong></h3>
                     <ul style={{ listStyleType: 'disc', paddingLeft: '20px' }}>
-                        <li>Name of the Account: Conference NIT Rourkela</li>
+                        <li>Name of the Account: Conference NIT Silchar</li>
                         <li>Account Number: 36734418111</li>
                         <li>IFSC code: SBIN0002109</li>
                         <li>Bank Name: State Bank of India</li>
-                        <li>Branch: SBI, NIT Campus, Rourkela</li>
-                        <li>Address: SBI, NIT Campus, Rourkela-769008, Odisha
+                        <li>Branch: SBI, NIT Campus, Silchar</li>
+                        <li>Address: SBI, NIT Campus, Silchar-788010, Assam
                             <ul style={{ listStyleType: 'circle', paddingLeft: '20px' }}>
                                 <li>Account Type: Saving Account</li>
                                 <li>Swift Code: SBININBB137 (Commercial)</li>

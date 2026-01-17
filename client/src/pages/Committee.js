@@ -6,7 +6,7 @@ function Committee() {
     {
       name: "Prof. K Umamaheswar Rao",
       role: "Patron",
-      description: "Director, National Institute of Technology, Rourkela",
+      description: "Director, National Institute of Technology, Silchar",
       image: "/images/profs/Prof. K Umamaheswar.jpeg"
     },
     {
@@ -18,25 +18,25 @@ function Committee() {
     {
       name: "Prof. D R K Parhi",
       role: "Chairman",
-      description: "Dept. of Mechanical Engineering, National Institute of Technology, Rourkela",
+      description: "Dept. of Mechanical Engineering, National Institute of Technology, Silchar",
       image: "/images/profs/Prof. Parhi.jpg",
     },
     {
       name: "Prof. B B V L Deepak",
       role: "Convener",
-      description: "Dept. of Industrial Design, National Institute of Technology, Rourkela",
+      description: "Dept. of Industrial Design, National Institute of Technology, Silchar",
       image: "/images/profs/Prof. Deepak.jpg",
     },
     {
       name: "Prof. Dibya P Jena",
       role: "Coordinator",
-      description: "Dept. of Industrial Design, National Institute of Technology, Rourkela",
+      description: "Dept. of Industrial Design, National Institute of Technology, Silchar",
       image: "/images/profs/Prof. D P Jena.jpg",
     },
     {
       name: "Prof. Mohit Lal",
       role: "Coordinator",
-      description: "Dept. of Industrial Design, National Institute of Technology, Rourkela",
+      description: "Dept. of Industrial Design, National Institute of Technology, Silchar",
       image: "/images/profs/prof. M Lal.jpg",
     },
   ]
@@ -78,17 +78,17 @@ function Committee() {
                 <h2 className="mb-4 text-4xl tracking-tight font-extrabold text-blue-200 dark:text-white">Local Organizing Committee</h2>
               </div>
               <ul className="text-left">
-                <li className="p-2">Prof. S Murugan, National Institute of Technology, Rourkela, India</li>
-                <li className="p-2">Prof. J Srinivas, National Institute of Technology, Rourkela, India</li>
-                <li className="p-2">Prof. U C Pati, National Institute of Technology, Rourkela, India</li>
-                <li className="p-2">Prof. M R khan, National Institute of Technology, Rourkela, India</li>
-                <li className="p-2">Prof. S Gopalkrishna, National Institute of Technology, Rourkela, India</li>
-                <li className="p-2">Prof. S Kar, National Institute of Technology, Rourkela, India</li>
-                <li className="p-2">Prof. S K Das, National Institute of Technology, Rourkela, India</li>
-                <li className="p-2">Prof. S Susovan, National Institute of Technology, Rourkela, India</li>
-                <li className="p-2">Prof. P S Balaji, National Institute of Technology, Rourkela, India</li>
-                <li className="p-2">Prof. K Naik, National Institute of Technology, Rourkela, India</li>
-                <li className="p-2">Prof. S Heramith, National Institute of Technology, Rourkela, India</li>
+                <li className="p-2">Prof. S Murugan, National Institute of Technology, Silchar, India</li>
+                <li className="p-2">Prof. J Srinivas, National Institute of Technology, Silchar, India</li>
+                <li className="p-2">Prof. U C Pati, National Institute of Technology, Silchar, India</li>
+                <li className="p-2">Prof. M R khan, National Institute of Technology, Silchar, India</li>
+                <li className="p-2">Prof. S Gopalkrishna, National Institute of Technology, Silchar, India</li>
+                <li className="p-2">Prof. S Kar, National Institute of Technology, Silchar, India</li>
+                <li className="p-2">Prof. S K Das, National Institute of Technology, Silchar, India</li>
+                <li className="p-2">Prof. S Susovan, National Institute of Technology, Silchar, India</li>
+                <li className="p-2">Prof. P S Balaji, National Institute of Technology, Silchar, India</li>
+                <li className="p-2">Prof. K Naik, National Institute of Technology, Silchar, India</li>
+                <li className="p-2">Prof. S Heramith, National Institute of Technology, Silchar, India</li>
 
               </ul>
             </div>
@@ -132,7 +132,7 @@ function Committee() {
                 <li className="p-2">Prof. Om Prakash Sahu, Vellore Institute of Technology, India</li>
                 <li className="p-2">Prof. G Mohanta, Amrita Viswa Vidyapeetham, Chennai, India</li>
                 <li className="p-2">Prof. A Rout, Christ University, Bengaluru, India</li>
-                <li className="p-2">Dr. Sampat Kumar, National Institute of Technology, Rourkela</li>
+                <li className="p-2">Dr. Sampat Kumar, National Institute of Technology, Silchar</li>
                 <li className="p-2">Prof. B Patle, ADT University, Pune</li>
                 <li className="p-2">Prof. P C Jena, Veer Surendra Sai University of Technology, Burla, India</li>
                 <li className="p-2">Prof. K Satyababu, IIITDDM Karnool, India</li>

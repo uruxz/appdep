@@ -7,10 +7,10 @@ export function Announcements() {
   return (
     <section className="container mx-auto flex flex-col items-center px-4 py-10 my-10">
       <Typography variant="h6" className="text-center mb-2" color="orange">
-        Lorem
+        About
       </Typography>
       <Typography variant="h3" className="text-center" color="blue-gray">
-        Lorem Ipsum 2024
+        What is Product Design
       </Typography>
       <Typography
         variant="lead"

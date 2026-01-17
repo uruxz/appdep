@@ -7,32 +7,32 @@ const contacts = [
 		name: 'Prof. BBVL Deepak',
 		title: 'Convener, IPDIMS',
 		position: 'Associate Professor',
-		department: 'Department of Industrial Design',
-		institution: 'National Institute of Technology, Rourkela',
+		department: 'Department of Electrical Engineering',
+		institution: 'National Institute of Technology, Silchar',
 		phone: 'Tel. 0661 2462855(o)'
 	},
 	{
 		name: 'Prof. Dayal R Parhi',
 		title: 'Chairman, IPDIMS',
 		position: 'Professor (HAG)',
-		department: 'Department of Mechanical Engineering',
-		institution: 'National Institute of Technology, Rourkela',
+		department: 'Department of Electrical Engineering',
+		institution: 'National Institute of Technology, Silchar',
 		phone: 'Tel. 0661 2462514(o)'
 	},
 	{
 		name: 'Prof. Mohit Lal',
 		title: 'Coordinator, IPDIMS',
 		position: 'Assistant Professor',
-		department: 'Department of Industrial Design',
-		institution: 'National Institute of Technology, Rourkela',
+		department: 'Department of Electrical Engineering',
+		institution: 'National Institute of Technology, Silchar',
 		phone: 'Tel. 0661 2462856 (o)'
 	},
 	{
 		name: 'Prof. Dibya P Jean',
 		title: 'Coordinator, IPDIMS',
 		position: 'Associate Professor & Head of the Department',
-		department: 'Department of Industrial Design',
-		institution: 'National Institute of Technology, Rourkela',
+		department: 'Department of Electrical Engineering',
+		institution: 'National Institute of Technology, Silchar',
 		phone: 'Tel. 0661 2462855 (o)'
 	}
 ];

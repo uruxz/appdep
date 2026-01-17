@@ -38,7 +38,7 @@ function VenueAccommodation() {
                                     </span>
 
                                     <h2 className="mt-4 text-base font-medium text-gray-800 dark:text-white">Venue</h2>
-                                    <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">Department of Industrial Design, National Institute of Technology, Rourkela, Odisha-769008</p>
+                                    <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">Department of Industrial Design, National Institute of Technology, Silchar, Assam-788010</p>
                                 </div>
 
                                 {/* accomodation */}
@@ -58,12 +58,12 @@ function VenueAccommodation() {
                                     </span>
 
                                     <h2 className="mt-4 text-base font-medium text-gray-800 dark:text-white">Reach Us</h2>
-                                    <p className="mt-2 text-sm text-gray-500 dark:text-gray-400 text-justify">The city of Rourkela is a bustling industrial town, cosmopolitan by nature and is well connected to all parts of the country by road and rail. It is en-route Howrah-Mumbai main line of South-Eastern Railway. Nesting amidst greenery on all sides, NIT campus is approximately 7km from Rourkela railway station. The nearest airports are Jharsiguda, Ranchi, Kolkata and Bhubaneswar, which are well connected by trains.</p>
+                                    <p className="mt-2 text-sm text-gray-500 dark:text-gray-400 text-justify">The city of Silchar is a vibrant city in Assam, well connected to all parts of the country by road and rail. It is well served by the Northeastern Railway. Nesting amidst greenery on all sides, NIT Silchar campus is approximately 10km from Silchar railway station. The nearest airports are Silchar Airport, Guwahati, Kolkata and Dibrugarh, which are well connected by flights and trains.</p>
                                 </div>
                             </div>
 
                             <div className="overflow-hidden rounded-lg lg:col-span-2 h-96 lg:h-auto">
-                                <iframe width="100%" height="100%" frameborder="0" title="map" marginheight="0" marginwidth="0" scrolling="no" src="https://maps.google.com/maps?width=100%&amp;height=600&amp;hl=en&amp;q=National%20Institute%20of%20Technology,%20Sector%201,%20Rourkela,%20Odisha&amp;ie=UTF8&amp;t=&amp;z=14&amp;iwloc=B&amp;output=embed"></iframe>
+                                <iframe width="100%" height="100%" frameborder="0" title="map" marginheight="0" marginwidth="0" scrolling="no" src="https://maps.google.com/maps?width=100%&amp;height=600&amp;hl=en&amp;q=National%20Institute%20of%20Technology,%20Silchar,%20Assam&amp;ie=UTF8&amp;t=&amp;z=14&amp;iwloc=B&amp;output=embed"></iframe>
                             </div>
                         </div>
                     </div>

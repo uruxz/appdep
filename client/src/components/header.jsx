@@ -104,9 +104,9 @@ export function Header({ page = 'nothome' }) {
         </ul>
         <div className="hidden items-center gap-4 lg:flex">
           <img
-            alt="nitr logo"
-            src="/logos/nit_rourkela.png"
-            className="h-10"
+            alt="nits logo"
+            src="/logos/nit_silchar.svg"
+            className="h-16"
           />
         </div>
 
